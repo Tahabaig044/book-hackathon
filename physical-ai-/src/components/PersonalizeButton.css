@@ -1,0 +1,100 @@
+.personalize-container {
+  position: relative;
+  display: inline-block;
+  margin: 10px 0;
+}
+
+.personalize-toggle {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.personalize-toggle:hover {
+  background-color: #45a049;
+}
+
+.personalize-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  z-index: 1000;
+  padding: 15px;
+  margin-top: 5px;
+}
+
+.personalize-menu h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 16px;
+}
+
+.preference-group {
+  margin-bottom: 15px;
+}
+
+.preference-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.preference-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.2);
+}
+
+.preference-actions {
+  margin: 15px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.reset-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.reset-btn:hover {
+  background-color: #da190b;
+}
+
+.preference-info {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
